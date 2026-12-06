@@ -1,0 +1,3 @@
+Modèle,Temps entraînement (s),Temps prédiction (s),Accuracy,Precision,Recall,F1-score,Taille (MB)
+Random Forest,1.279,0.145,1.0,1.0,1.0,1.0,0.551
+LightGBM,2.437,0.175,0.9999848853554208,1.0,0.9999618174875907,0.9999809083793123,0.684

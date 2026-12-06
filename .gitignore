@@ -1,0 +1,10 @@
+
+.venv/
+.venv-1/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+.env
+data/raw/
+data/silver/
+data/gold/
